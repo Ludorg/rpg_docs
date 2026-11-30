@@ -40,18 +40,18 @@ Erohye reçoit alors 4 PX, car (20 / (4 + 1)). -->
 
 | Joueur    | Personnage    | Métier (niveau 0)     | Origines                                                       | Classe           | Niveau | PX                       |
 |-----------|---------------|-----------------------|----------------------------------------------------------------|------------------|--------|--------------------------|
-| Elena     | Lilylia       | Fermière              | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Guerrier         | 1      | 66 <!-- 10+6+10+16+9+15 --> |
+| Elena     | Lilylia       | Fermière              | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Guerrier         | 2      | 66 <!-- 10+6+10+16+9+15 --> |
 | Elena     | Raya          | Serrurière            | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Voleur           | 1      | 45 <!-- 10+6+10+08+4+07 --> |
-| Sophie    | Amalia        | Halfeline Bohémienne  | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Halfelin         | 1      | 61 <!-- 10+6+05+16+9+15 --> |
+| Sophie    | Amalia        | Halfeline Bohémienne  | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Halfelin         | 2      | 61 <!-- 10+6+05+16+9+15 --> |
 | Sophie    | Wulf Gangus   | Ménestrel             | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Mage             | 1      | 40 <!-- 10+6+05+08+4+07 --> |
-| Augustin  | Belle         | Orpheline             | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Mage             | 1      | 66 <!-- 10+6+10+16+9+15 --> |
-| Augustin  | Gloin         | Nain Forgeron         | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 1      | 66 <!-- 10+6+10+16+9+15 --> |
-| Juge      | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 1      | 66 <!-- 10+6+10+16+9+15 --> |
-| Félix     | Gurdil        | Nain Myciculteur      | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 1      | 58 <!-- 10+3+10+16+4+15 --> |
+| Augustin  | Belle         | Orpheline             | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Mage             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
+| Augustin  | Gloin         | Nain Forgeron         | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
+| Juge      | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 2      | 66 <!-- 10+6+10+16+9+15 --> |
+| Félix     | Gurdil        | Nain Myciculteur      | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 58 <!-- 10+3+10+16+4+15 --> |
 | Félix     | Merry         | Hafelin Usurier       | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Halfelin         | 1      | 37 <!-- 10+3+05+08+4+07 --> |
 | Stéphanie | Khar-Schi-Mõn | Diseur de bonne aventure | Mherkin                                                     | ?                | 1      | 29 <!-- 00+0+10+08+4+07 --> |
-| Stéphanie | Waff          | Mendiant de Guilde    | Mherkin                                                        | Voleur           | 1      | 50 <!-- 00+0+10+16+9+15 --> |
-| Enzo      | Tomas         | Soldat                | Mherkin                                                        | Guerrier         | 1      | 50 <!-- 00+0+10+16+9+15 --> |
+| Stéphanie | Waff          | Mendiant de Guilde    | Mherkin                                                        | Voleur           | 2      | 50 <!-- 00+0+10+16+9+15 --> |
+| Enzo      | Tomas         | Soldat                | Mherkin                                                        | Guerrier         | 2      | 50 <!-- 00+0+10+16+9+15 --> |
 | Matis     | Danube        | Nain pêcheur          | Mherkin                                                        | Nain             | 1      | 42 <!-- 00+0+10+16+9+07 --> |
 | Sophie    | Britanice     | Fromagère             | Caerwynd                                                       | Clerc (Pélagia)  | 2      | 108 <!-- 4+10+4+4+6+8+10+12+4+6+2+3+2+6+12+15  --> |
 | Sophie    | Yttruyakin    | Apprentie magiciennce | Strathford ; Libérée dans la Forteresse des Seigneurs du Chaos | Mage             | 3      | 114 <!-- 4+10+4+2+6+8+10+12+2+2+6+9+6+6+12+15  --> |
