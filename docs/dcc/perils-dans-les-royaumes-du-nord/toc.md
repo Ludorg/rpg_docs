@@ -29,6 +29,7 @@ Ci-après, mes notes, résumés et documents pour les joueurs sur les sessions p
 - [Session 2.04 : La Garnison Royale arrive à la ferme du Vieux Buck](./dcc_cdt_2026_10_16) - Quelque chose dort dans la Grange du Vieux Buck
 - [Session 2.05 : Le Manoir Delalerre](./dcc_cdt_2026_10_30) - Le Manoir des Gnôlls - Première partie
 - [Session 2.06 : Le Manoir Delalerre](./dcc_cdt_2026_11_13) - Le Manoir des Gnôlls - Deuxième partie
+- [Session 2.07 : Le Manoir Delalerre](./dcc_cdt_2026_11_27) - Le Manoir des Gnôlls - Dernière partie
 
 ## Accessoires et documents utiles aux joueurs
 
@@ -41,6 +42,7 @@ Les cartes ci-dessous sont celles de la région explorée par les joueurs, avec 
 - [Les alentours des villages de Hirot et Strathford](./assets/Environs-de-Strathford-et-Hirot-r.jpg)
 - [Strathford, Hirot et Ferryton](./assets/strathford-hirot-ferryton-r.jpg)
 - [La baie de Valfors](./assets/valfors-bay-r.jpg)
+- [Les alentours de Mherkin]((./assets/mherkin-fog.png))
 
 ### Personnages et lieux
 

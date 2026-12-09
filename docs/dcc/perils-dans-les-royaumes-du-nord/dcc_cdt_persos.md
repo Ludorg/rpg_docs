@@ -34,7 +34,7 @@ Erohye reçoit alors 4 PX, car (20 / (4 + 1)). -->
 <!-- Quelque chose dort dans la grange du Vieux Buck / Session 2.4 = 10 PX -->
 <!-- Le Manoir des Gnôlls partie 1 / Session 2.5 = 16 PX -->
 <!-- Le Manoir des Gnôlls partie 2 / Session 2.6 = 9 PX -->
-<!-- Le Manoir des Gnôlls partie 2 / Session 2.7 = 15 PX -->
+<!-- Le Manoir des Gnôlls partie 3 / Session 2.7 = 15 PX -->
 
 <!-- echo 4+10+4+4+6+8+10+12+4+6+6+9 | bc -->
 
