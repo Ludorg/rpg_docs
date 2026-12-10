@@ -46,7 +46,7 @@ Erohye reçoit alors 4 PX, car (20 / (4 + 1)). -->
 | Sophie    | Wulf Gangus   | Ménestrel             | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Mage             | 1      | 40 <!-- 10+6+05+08+4+07 --> |
 | Augustin  | Belle         | Orpheline             | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Mage             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
 | Augustin  | Gloin         | Nain Forgeron         | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
-| Juge      | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 2      | 66 <!-- 10+6+10+16+9+15 --> |
+| Juge      | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 2      | 45 <!-- 10+6+10+08+4+07 --> |
 | Félix     | Gurdil        | Nain Myciculteur      | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 58 <!-- 10+3+10+16+4+15 --> |
 | Félix     | Merry         | Hafelin Usurier       | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Halfelin         | 1      | 37 <!-- 10+3+05+08+4+07 --> |
 | Stéphanie | Khar-Schi-Mõn | Diseur de bonne aventure | Mherkin                                                     | ?                | 1      | 29 <!-- 00+0+10+08+4+07 --> |
