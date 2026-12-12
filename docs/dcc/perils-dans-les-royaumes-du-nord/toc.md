@@ -30,6 +30,7 @@ Ci-après, mes notes, résumés et documents pour les joueurs sur les sessions p
 - [Session 2.05 : Le Manoir Delalerre](./dcc_cdt_2026_10_30) - Le Manoir des Gnôlls - Première partie
 - [Session 2.06 : Le Manoir Delalerre](./dcc_cdt_2026_11_13) - Le Manoir des Gnôlls - Deuxième partie
 - [Session 2.07 : Le Manoir Delalerre](./dcc_cdt_2026_11_27) - Le Manoir des Gnôlls - Dernière partie
+- [Session 2.08 : Le Puits du Ver](./dcc_cdt_2026_12_11)
 
 ## Accessoires et documents utiles aux joueurs
 
