@@ -35,31 +35,35 @@ Erohye reçoit alors 4 PX, car (20 / (4 + 1)). -->
 <!-- Le Manoir des Gnôlls partie 1 / Session 2.5 = 16 PX -->
 <!-- Le Manoir des Gnôlls partie 2 / Session 2.6 = 9 PX -->
 <!-- Le Manoir des Gnôlls partie 3 / Session 2.7 = 15 PX -->
+<!-- Le Puits du Ver / Session 2.8 = 12 PX -->
 
 <!-- echo 4+10+4+4+6+8+10+12+4+6+6+9 | bc -->
 
-| Joueur    | Personnage    | Métier (niveau 0)     | Origines                                                       | Classe           | Niveau | PX                       |
-|-----------|---------------|-----------------------|----------------------------------------------------------------|------------------|--------|--------------------------|
-| Elena     | Lilylia       | Fermière              | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Guerrier         | 2      | 66 <!-- 10+6+10+16+9+15 --> |
-| Elena     | Raya          | Serrurière            | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Voleur           | 1      | 45 <!-- 10+6+10+08+4+07 --> |
-| Sophie    | Amalia        | Halfeline Bohémienne  | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Halfelin         | 2      | 61 <!-- 10+6+05+16+9+15 --> |
-| Sophie    | Wulf Gangus   | Ménestrel             | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Mage             | 1      | 40 <!-- 10+6+05+08+4+07 --> |
-| Augustin  | Belle         | Orpheline             | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Mage             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
-| Augustin  | Gloin         | Nain Forgeron         | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 66 <!-- 10+6+10+16+9+15 --> |
-| Juge      | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 2      | 45 <!-- 10+6+10+08+4+07 --> |
-| Félix     | Gurdil        | Nain Myciculteur      | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 58 <!-- 10+3+10+16+4+15 --> |
-| Félix     | Merry         | Hafelin Usurier       | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Halfelin         | 1      | 37 <!-- 10+3+05+08+4+07 --> |
-| Stéphanie | Khar-Schi-Mõn | Diseur de bonne aventure | Mherkin                                                     | ?                | 1      | 29 <!-- 00+0+10+08+4+07 --> |
-| Stéphanie | Waff          | Mendiant de Guilde    | Mherkin                                                        | Voleur           | 2      | 50 <!-- 00+0+10+16+9+15 --> |
-| Enzo      | Tomas         | Soldat                | Mherkin                                                        | Guerrier         | 2      | 50 <!-- 00+0+10+16+9+15 --> |
-| Matis     | Danube        | Nain pêcheur          | Mherkin                                                        | Nain             | 1      | 42 <!-- 00+0+10+16+9+07 --> |
-| Sophie    | Britanice     | Fromagère             | Caerwynd                                                       | Clerc (Pélagia)  | 2      | 108 <!-- 4+10+4+4+6+8+10+12+4+6+2+3+2+6+12+15  --> |
-| Sophie    | Yttruyakin    | Apprentie magiciennce | Strathford ; Libérée dans la Forteresse des Seigneurs du Chaos | Mage             | 3      | 114 <!-- 4+10+4+2+6+8+10+12+2+2+6+9+6+6+12+15  --> |
-| Félix     | Talion        | Coupeur de bourse     | Hirot                                                          | Voleur           | 2      | 87  <!-- 0+00+0+4+3+8+10+12+4+6+6+9+6+2+12+05  --> |
-| Félix     | Enoriel       | Elfe Forestier        | Hirot                                                          | Elfe             | 2      | 50  <!-- 0+00+0+4+3+8+05+06+2+3+3+3+2+2+04+05  --> |
-| Augustin  | Artus Stinc   | Coupeur de bourse     | Hirot                                                          | Voleur           | 2      | 84  <!-- 0+10+0+0+0+0+10+12+4+6+3+3+3+6+12+15  --> |
-| Augustin  | Horos         | Elfe Sage             | Hirot                                                          | Elfe             | 2      | 68  <!-- 0+10+0+0+0+0+05+06+2+3+3+3+3+6+12+15  --> |
-| Augustin  | Theldur       | Fermier               | Frosteye Mountains                                             | Clerc (Crom)     | 2      | 50  <!-- 0+21+0+0+0+0+00+00+0+0+3+9+6+2+04+05  --> |
+| Joueur                    | Personnage    | Métier (niveau 0)     | Origines                                                       | Classe           | Niveau | PX                       |
+|---------------------------|---------------|-----------------------|----------------------------------------------------------------|------------------|--------|--------------------------|
+| Elena                     | Lilylia       | Fermière              | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Guerrier         | 2      | 78 <!-- 10+6+10+16+9+15+12 --> |
+| Elena                     | Raya          | Serrurière            | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Voleur           | 1      | 49 <!-- 10+6+10+08+4+07+04 --> |
+| Sophie                    | Amalia        | Halfeline Bohémienne  | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Halfelin         | 2      | 73 <!-- 10+6+05+16+9+15+12 --> |
+| Sophie                    | Wulf Gangus   | Ménestrel             | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Mage             | 1      | 44 <!-- 10+6+05+08+4+07+04 --> |
+| Augustin                  | Belle         | Orpheline             | Guidée vers la Brèche dans le Ciel par la Dame en Bleu         | Mage             | 2      | 78 <!-- 10+6+10+16+9+15+12 --> |
+| Augustin                  | Gloin         | Nain Forgeron         | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 70 <!-- 10+6+10+16+9+15+04 --> |
+| _Juge ou invités_         | Albert        | Fromager              | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Clerc (Justicia) | 1      | 57 <!-- 10+6+10+08+4+07+12 --> |
+| Félix                     | Gurdil        | Nain Myciculteur      | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Nain             | 2      | 62 <!-- 10+3+10+16+4+15+04 --> |
+| Félix                     | Merry         | Hafelin Usurier       | Guidé vers la Brèche dans le Ciel par la Dame en Bleu          | Halfelin         | 1      | 41 <!-- 10+3+05+08+4+07+04 --> |
+| Stéphanie                 | Khar-Schi-Mõn | Diseur de bonne aventure | Mherkin                                                     | ?                | 1      | 33 <!-- 00+0+10+08+4+07+04 --> |
+| Stéphanie                 | Waff          | Mendiant de Guilde    | Mherkin                                                        | Voleur           | 2      | 54 <!-- 00+0+10+16+9+15+04 --> |
+| Enzo                      | Tomas         | Soldat                | Mherkin                                                        | Guerrier         | 2      | 54 <!-- 00+0+10+16+9+15+04 --> |
+| Sophie                    | Britanice     | Fromagère             | Caerwynd                                                       | Clerc (Pélagia)  | 2      | 108 <!-- 4+10+4+4+6+8+10+12+4+6+2+3+2+6+12+15  --> |
+| Sophie                    | Yttruyakin    | Apprentie magiciennce | Strathford ; Libérée dans la Forteresse des Seigneurs du Chaos | Mage             | 3      | 114 <!-- 4+10+4+2+6+8+10+12+2+2+6+9+6+6+12+15  --> |
+| Félix                     | Talion        | Coupeur de bourse     | Hirot                                                          | Voleur           | 2      | 87  <!-- 0+00+0+4+3+8+10+12+4+6+6+9+6+2+12+05  --> |
+| Félix                     | Enoriel       | Elfe Forestier        | Hirot                                                          | Elfe             | 2      | 50  <!-- 0+00+0+4+3+8+05+06+2+3+3+3+2+2+04+05  --> |
+| Augustin                  | Artus Stinc   | Coupeur de bourse     | Hirot                                                          | Voleur           | 2      | 84  <!-- 0+10+0+0+0+0+10+12+4+6+3+3+3+6+12+15  --> |
+| Augustin                  | Horos         | Elfe Sage             | Hirot                                                          | Elfe             | 2      | 68  <!-- 0+10+0+0+0+0+05+06+2+3+3+3+3+6+12+15  --> |
+| Augustin                  | Theldur       | Fermier               | Frosteye Mountains                                             | Clerc (Crom)     | 2      | 50  <!-- 0+21+0+0+0+0+00+00+0+0+3+9+6+2+04+05  --> |
+
+Qui a joué le Clerc Albert ?
+- Juge Ludorg (S2.3 + S2.4)
+- Lucile (S2.8)
 
 ### Table des Points d'Expérience
 
@@ -81,6 +85,7 @@ Erohye reçoit alors 4 PX, car (20 / (4 + 1)). -->
 
 | Joueur | Personnage | Métier (niveau 0) | Village d'origine | Classe | Niveau | PX |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Matis | Danube | Nain pêcheur | Mherkin | Nain | 1 | 48 <!-- 00+0+10+16+9+07+04 --> |
 | Enzo | Valor (disparu dans Elfland) | Elfe Avocat | Mherkin | ?? | 0 | 5 |
 | Elena | Icar | Scribe | ?? | ?? | 0 | 10 |
 | Augustin | Siméon | Garde de Caravane | ?? | ?? | 0 | 10 |
