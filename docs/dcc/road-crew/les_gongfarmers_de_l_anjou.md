@@ -26,6 +26,19 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
 - Scénario : SSSSSSSSS
 - Joueurs : J -->
 
+### 2026/12/05 : Dinosaur Crawl Classics
+
+[<img alt="visuel-2026/12/05" title ="2026/12/05" src="./img/2026-12-05_dicc-aff-v0.jpg" class="center" width="20%">](./img/2026-12-05_dicc-aff-v0.jpg)
+
+- Lieu : Ludothèque de Belle-Beille, Angers (avec ImaJn'ère)
+- 2 sessions :
+  - Session 1
+    - Juge : Augustin
+    - Joueurs : 5
+  - Session 2
+    - Juge : Romain
+    - Joueurs : 4
+
 ### 2026/11/15 : Dungeon Crawk Kitchen #2 (DCK #2)
 
 [<img alt="visuel-2026/11/15" title ="2026/11/15" src="./img/2026-11-15_dcc-dck2-Picture2tt-r.jpg" class="center" width="20%">](./img/2026-11-15_dcc-dck2-Picture2tt-r.jpg)
