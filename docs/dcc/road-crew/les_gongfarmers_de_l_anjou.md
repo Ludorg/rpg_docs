@@ -122,7 +122,7 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
   - Session 0 (improvisée)
     - Juge : Augustin
     - Scénario : Inside Cyclop's Kitchen (module DCK #1)
-    - Joueurs : ?
+    - Joueurs : 3
   - Session 1
     - Juge : Ludovic/Ludorg
     - Scénario : Les Légendes ne naissent pas (Dungeon Crawl Classics #0 - Legends are made not born)
