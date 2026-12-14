@@ -78,6 +78,25 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
     - Scénario : Le Portail sous les Étoiles (The Portal Under the Stars)
     - Joueurs : 5
 
+### 2026/06/08 : Soirée Dungeon Crawl Classics aux Conjurés du Temporel (évènement réservé aux adhérents)
+
+[<img alt="visuel-2026/06/08" title ="2026/06/08" src="./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg" class="center" width="20%">](./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg)
+
+- Lieu : Les Conjurés du Temporel, Angers
+- 3 sessions :
+  - Session 1
+    - Juge : Augustin
+    - Scénario : La Maison des Gnoles
+    - Joueurs : 5
+  - Session 2
+    - Juge : Ludovic/Ludorg
+    - Scénario : Le Portail sous les Etoiles
+    - Joueurs : 4
+  - Session 3
+    - Juge : Romain
+    - Scénario : Ninja City
+    - Joueurs : 4
+
 ### 2026/05/23+24 : Salon ImaJn'ère
 
 [<img alt="visuel-2026/05/23+24" title ="2026/05/23+24" src="./img/2026-05-23-24_imjnr-prv2.1-1-r.jpg" class="center" width="20%">](./img/2026-05-23-24_imjnr-prv2.1-1-r.jpg)
