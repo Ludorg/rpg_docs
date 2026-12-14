@@ -34,12 +34,14 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
 - 2 sessions :
   - Session 1
     - Juge : Augustin
+    - Scénario : Au delà de la Vallée
     - Joueurs : 5
   - Session 2
     - Juge : Romain
+    - Scénario : Terror Under the Blood Moon, adaptation de l'[épisode de la série Primal](https://primaltv.fandom.com/wiki/Terror_Under_the_Blood_Moon)
     - Joueurs : 4
 
-### 2026/11/15 : Dungeon Crawk Kitchen #2 (DCK #2)
+### 2026/11/15 : Dungeon Crawl Kitchen #2 (DCK #2)
 
 [<img alt="visuel-2026/11/15" title ="2026/11/15" src="./img/2026-11-15_dcc-dck2-Picture2tt-r.jpg" class="center" width="20%">](./img/2026-11-15_dcc-dck2-Picture2tt-r.jpg)
 
@@ -80,7 +82,7 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
 
 ### 2026/06/08 : Soirée Dungeon Crawl Classics aux Conjurés du Temporel (évènement réservé aux adhérents)
 
-[<img alt="visuel-2026/06/08" title ="2026/06/08" src="./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg" class="center" width="20%">](./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg)
+[<img alt="visuel-2026/06/08" title ="2026/06/08" src="./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg" class="center" width="30%">](./img/2026-06-08_dcc-cdt-aff-2026-6-8-v2-1-r.jpg)
 
 - Lieu : Les Conjurés du Temporel, Angers
 - 3 sessions :
@@ -95,7 +97,7 @@ Un aperçu rapide des sessions organisées par Les Gongfarmers de l'Anjou, class
   - Session 3
     - Juge : Romain
     - Scénario : Ninja City
-    - Joueurs : 4
+    - Joueurs : 5
 
 ### 2026/05/23+24 : Salon ImaJn'ère
 
